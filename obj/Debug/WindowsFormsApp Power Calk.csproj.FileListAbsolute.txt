@@ -1,0 +1,6 @@
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\WindowsFormsApp Power Calk.csproj.AssemblyReference.cache
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\WindowsFormsApp_Power_Calk.Form1.resources
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\WindowsFormsApp_Power_Calk.Properties.Resources.resources
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\WindowsFormsApp Power Calk.csproj.GenerateResource.cache
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\WindowsFormsApp Power Calk.csproj.CoreCompileInputs.cache
+C:\repos\WindowsFormsApp Power Calk\obj\Debug\PowerCalkApp.Form1.resources
